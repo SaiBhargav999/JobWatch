@@ -1,0 +1,8 @@
+companies:
+  - name: Ramp
+    ats_type: ashby
+    org_slug: ramp
+    poll_interval: 180
+    include_titles: ["engineer", "backend", "sde", "ai", "ml"]
+    exclude_titles: ["manager", "lead", "staff", "principal", "director", "intern"]
+
